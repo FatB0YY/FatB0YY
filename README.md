@@ -1,8 +1,8 @@
 # Hi, I'm Rodion Ramazanov 👋
 
-**Applied AI Engineer & Full-Stack Developer**
+**AI Engineer | Forward Deployed Engineer | Full-Stack Developer | LLMs, RAG & AI Agents**
 
-I build LLM applications for code search and workflow automation. When you ask a code assistant where an agent executes a tool call, it should take you [straight to the line that runs it](https://github.com/FatB0YY/brainfirmware/blob/3708ab6349326268526850e200b77ee2ac1f7ce3/patterns/function_calling/function_calling.py#L252).
+I build LLM applications for code search and workflow automation. I specialize in building LLM-powered applications, retrieval-augmented generation (RAG) systems and AI agents. My expertise spans model inference, evaluation, backend architecture and full-stack development.
 
 [Telegram @iamrodionn](https://t.me/iamrodionn) · [rodion.rm111@icloud.com](mailto:rodion.rm111@icloud.com) · [GitHub @FatB0YY](https://github.com/FatB0YY)
 
