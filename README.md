@@ -1,12 +1,18 @@
 # Hi, I'm Rodion Ramazanov 👋
 
+**Applied AI Engineer & Full-Stack Developer**
+
+I build LLM applications for code search and workflow automation. When you ask a code assistant where an agent executes a tool call, it should take you [straight to the line that runs it](https://github.com/FatB0YY/brainfirmware/blob/3708ab6349326268526850e200b77ee2ac1f7ce3/patterns/function_calling/function_calling.py#L252).
+
 [Telegram @iamrodionn](https://t.me/iamrodionn) · [rodion.rm111@icloud.com](mailto:rodion.rm111@icloud.com) · [GitHub @FatB0YY](https://github.com/FatB0YY)
 
-**Fullstack Developer & LLM Engineer**
+- **RAG & agents** — I combine keyword and vector search, then rerank the results before passing them to the model. My agents can pause for human approval and resume from a checkpoint.
+- **Evaluation & model serving** — I test retrieval, answer quality and tool selection separately. When comparing models, I track task success rate, time to first token and cost per successful task.
+- **Full-stack development** — I build streaming APIs with Python and FastAPI, backed by PostgreSQL and Redis. My TypeScript work spans React, Next.js and Node.js.
 
-I build React and TypeScript frontends and Node.js APIs with Express and NestJS. My web work includes frontend architecture, performance and third-party integrations.
+## AI engineering projects
 
-**I work on LLM inference and model serving, and I’m interested in retrieval-augmented generation (RAG) and agents that use external tools. I plan to share code walkthroughs on reducing inference latency, measuring retrieval quality, and testing how reliably agents choose and use tools.**
+- **[brainfirmware](https://github.com/FatB0YY/brainfirmware)** — A collection of Python walkthroughs. Follow a [tool call over MCP](https://github.com/FatB0YY/brainfirmware/blob/main/protocols/mcp/README.md), [search Python code with FAISS](https://github.com/FatB0YY/brainfirmware/blob/main/retrieval/ast_indexing/README.md) or watch a [LangGraph support agent](https://github.com/FatB0YY/brainfirmware/blob/main/frameworks/langgraph/README.md) keep a draft ticket open while it asks for missing details.
 
 ## Under the hood
 
@@ -36,8 +42,3 @@ Problems that come up in real products — authentication flows, third-party wid
 
 - **[MIDDLE-PROJECT](https://github.com/FatB0YY/MIDDLE-PROJECT)** — Production-grade React article platform with a custom ESLint plugin that enforces Feature-Sliced Design boundaries. Storybook, component tests, visual regression tests and feature flags support UI changes, i18n and CI.
 - **[MFE-PEOPLE-HUB](https://github.com/FatB0YY/MFE-PEOPLE-HUB)** — A Module Federation host loads two React micro-frontends independently. They share profile updates through typed events, and one can keep working when the other fails to load.
-
-## React 19: hooks and new APIs
-
-- **[react-custom-hooks](https://github.com/FatB0YY/react-custom-hooks)** — 14 hooks covering stable callbacks, DOM event subscriptions, ref composition, frame throttling and resize observation.
-- **[react19-new-hooks](https://github.com/FatB0YY/react19-new-hooks)** — `use`, `useActionState`, `useOptimistic`, `useTransition`, `useDeferredValue`, `useEffectEvent` and the new `createRoot` error options, each shown as before vs after.
